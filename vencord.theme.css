@@ -1,0 +1,406 @@
+/**
+ * @name Tokyo Night Reborn
+ * @description Midnight indigo, electric blue, and neon cyan Discord theme matching the Tokyo Night Reborn Omarchy theme.
+ * @author Techaeris
+ * @version 1.0.0
+ * @source https://github.com/techaeris/omarchy-theme-tokyo-night-reborn
+ * @website https://techaeris.com/omarchy-themes-github/
+ */
+
+/* ============================================================================
+ * Tokyo Night Reborn — Self-Contained Omarchy Theme for Vencord / Vesktop / BetterDiscord
+ * Palette Source: colors.toml & shell.toml (Mode: Dark)
+ * ============================================================================ */
+
+:root,
+.theme-dark,
+.theme-light,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.visual-refresh.theme-light {
+  color-scheme: dark;
+
+  /* ── Omarchy Palette Reference Tokens ──────────────────────────────────── */
+  --omarchy-bg-primary: #1a1b26;
+  --omarchy-bg-secondary: #16161e;
+  --omarchy-bg-tertiary: #11121a;
+  --omarchy-bg-floating: #414868;
+  --omarchy-bg-selection: #292e42;
+
+  --omarchy-text-normal: #c0caf5;
+  --omarchy-text-bright: #c0caf5;
+  --omarchy-text-muted: #626c9a;
+  --omarchy-text-channels: #626c9a;
+
+  --omarchy-accent: #7aa2f7;
+  --omarchy-accent-hover: #8daff8;
+  --omarchy-accent-active: #6688cf;
+  --omarchy-accent-secondary: #7dcfff;
+  --omarchy-accent-text: #11121a;
+
+  --omarchy-positive: #9ece6a;
+  --omarchy-warning: #e0af68;
+  --omarchy-danger: #f7768e;
+
+  --omarchy-ansi-blue: #7aa2f7;
+  --omarchy-ansi-magenta: #ad8ee6;
+  --omarchy-ansi-cyan: #449dab;
+
+  --omarchy-border-subtle: rgba(192, 202, 245, 0.08);
+  --omarchy-border-normal: rgba(192, 202, 245, 0.14);
+  --omarchy-border-strong: rgba(192, 202, 245, 0.24);
+
+  /* ── Surfaces & Backgrounds (Classic + Visual Refresh) ─────────────────── */
+  --background-primary: #1a1b26;
+  --bg-base-primary: #1a1b26;
+  --background-base-low: #1a1b26;
+  --chat-background-default: #1a1b26;
+  --bg-overlay-chat: #1a1b26;
+  --bg-overlay-home: #1a1b26;
+  --home-background: #1a1b26;
+
+  --background-secondary: #16161e;
+  --background-secondary-alt: #16161e;
+  --bg-base-secondary: #16161e;
+  --background-base-lower: #16161e;
+  --bg-overlay-2: #16161e;
+  --bg-overlay-app-frame: #16161e;
+
+  --background-tertiary: #11121a;
+  --bg-base-tertiary: #11121a;
+  --background-base-lowest: #11121a;
+  --bg-overlay-3: #11121a;
+  --bg-mod-faint: rgba(65, 72, 104, 0.45);
+  --bg-mod-subtle: rgba(65, 72, 104, 0.65);
+  --bg-mod-normal: rgba(65, 72, 104, 0.85);
+  --bg-mod-strong: #414868;
+
+  --background-floating: #414868;
+  --bg-surface-raised: #414868;
+  --bg-surface-overlay: #414868;
+  --bg-overlay-floating: #414868;
+  --background-surface-high: #414868;
+  --background-surface-higher: #414868;
+  --background-surface-highest: #414868;
+  --background-nested-floating: #16161e;
+  --background-accent: #292e42;
+
+  --modal-background: #414868;
+  --modal-footer-background: #16161e;
+  --card-primary-bg: #16161e;
+  --card-secondary-bg: #11121a;
+  --autocomplete-bg: #414868;
+
+  --channeltextarea-background: #11121a;
+  --input-background: #11121a;
+  --input-border: rgba(192, 202, 245, 0.14);
+  --search-popout-option-fade: linear-gradient(90deg, transparent, #414868 80%);
+  --search-popout-option-fade-hover: linear-gradient(90deg, transparent, #292e42 80%);
+
+  /* ── Interactive Modifiers & Message Highlights ────────────────────────── */
+  --background-modifier-hover: rgba(192, 202, 245, 0.05);
+  --background-modifier-active: rgba(192, 202, 245, 0.1);
+  --background-modifier-selected: rgba(41, 46, 66, 0.85);
+  --background-modifier-accent: rgba(192, 202, 245, 0.08);
+
+  --background-message-hover: rgba(192, 202, 245, 0.035);
+  --background-mentioned: rgba(41, 46, 66, 0.55);
+  --background-mentioned-hover: rgba(41, 46, 66, 0.78);
+  --background-message-highlight: rgba(41, 46, 66, 0.55);
+  --background-message-highlight-hover: rgba(41, 46, 66, 0.78);
+  --background-message-automod: rgba(247, 118, 142, 0.12);
+  --background-message-automod-hover: rgba(247, 118, 142, 0.2);
+
+  /* ── Typography & Icons ────────────────────────────────────────────────── */
+  --text-normal: #c0caf5;
+  --text-default: #c0caf5;
+  --text-primary: #c0caf5;
+
+  --header-primary: #c0caf5;
+  --text-strong: #c0caf5;
+
+  --header-secondary: #626c9a;
+  --text-secondary: #626c9a;
+
+  --text-muted: #626c9a;
+  --text-tertiary: #626c9a;
+  --channels-default: #626c9a;
+  --channel-icon: #626c9a;
+  --channel-text-area-placeholder: #626c9a;
+  --textbox-markdown-syntax: #626c9a;
+
+  --interactive-normal: #c0caf5;
+  --interactive-hover: #c0caf5;
+  --interactive-active: #c0caf5;
+  --interactive-muted: #626c9a;
+
+  --icon-primary: #c0caf5;
+  --icon-secondary: #c0caf5;
+  --icon-tertiary: #626c9a;
+  --icon-muted: #626c9a;
+
+  /* ── Brand Accent, Links & Mentions ────────────────────────────────────── */
+  --brand-experiment: #7aa2f7;
+  --brand-experiment-500: #7aa2f7;
+  --brand-experiment-560: #8daff8;
+  --brand-experiment-600: #6688cf;
+  --brand-500: #7aa2f7;
+  --brand-560: #8daff8;
+  --brand-600: #6688cf;
+  --brand-experiment-10a: rgba(122, 162, 247, 0.1);
+  --brand-experiment-15a: rgba(122, 162, 247, 0.15);
+  --brand-experiment-20a: rgba(122, 162, 247, 0.2);
+  --brand-experiment-25a: rgba(122, 162, 247, 0.25);
+  --brand-experiment-30a: rgba(122, 162, 247, 0.3);
+
+  --text-link: #7aa2f7;
+  --text-link-low-saturation: #7dcfff;
+  --text-brand: #7aa2f7;
+  --control-brand-foreground: #7aa2f7;
+  --control-brand-foreground-new: #7aa2f7;
+  --focus-primary: #7aa2f7;
+
+  --mention-foreground: #7aa2f7;
+  --mention-background: rgba(122, 162, 247, 0.16);
+
+  --button-filled-brand-background: #7aa2f7;
+  --button-filled-brand-background-hover: #8daff8;
+  --button-filled-brand-background-active: #6688cf;
+  --button-filled-brand-text: #11121a;
+
+  --button-secondary-background: #414868;
+  --button-secondary-background-hover: #292e42;
+  --button-secondary-background-active: #11121a;
+
+  /* ── Semantic Status Colors (Online / Idle / DND) ──────────────────────── */
+  --status-positive: #9ece6a;
+  --status-positive-background: #9ece6a;
+  --status-positive-text: #11121a;
+  --text-positive: #9ece6a;
+  --info-positive-foreground: #9ece6a;
+  --info-positive-background: rgba(158, 206, 106, 0.14);
+
+  --status-warning: #e0af68;
+  --status-warning-background: #e0af68;
+  --status-warning-text: #11121a;
+  --text-warning: #e0af68;
+  --info-warning-foreground: #e0af68;
+  --info-warning-background: rgba(224, 175, 104, 0.14);
+
+  --status-danger: #f7768e;
+  --status-danger-background: #f7768e;
+  --status-danger-text: #11121a;
+  --text-danger: #f7768e;
+  --info-danger-foreground: #f7768e;
+  --info-danger-background: rgba(247, 118, 142, 0.14);
+  --button-danger-background: #f7768e;
+  --button-danger-background-hover: #d26479;
+
+  /* ── Borders & Scrollbars ──────────────────────────────────────────────── */
+  --border-faint: rgba(192, 202, 245, 0.08);
+  --border-subtle: rgba(192, 202, 245, 0.08);
+  --border-normal: rgba(192, 202, 245, 0.14);
+  --border-strong: rgba(192, 202, 245, 0.24);
+
+  --scrollbar-thin-thumb: #414868;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #414868;
+  --scrollbar-auto-track: #11121a;
+  --scrollbar-auto-scrollbar-color-thumb: #414868;
+  --scrollbar-auto-scrollbar-color-track: #11121a;
+}
+
+/* ============================================================================
+ * UI Polish — Scrollbars, Messages, Active Channel Pills, Code Blocks & Inputs
+ * ============================================================================ */
+
+/* Text Selection */
+::selection {
+  background-color: var(--omarchy-bg-selection);
+  color: var(--omarchy-text-bright);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--omarchy-bg-floating);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--omarchy-accent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Message Hover & Mention Highlight */
+[class*="message_"]:hover {
+  background-color: var(--background-message-hover);
+}
+
+[class*="mentioned_"] {
+  background-color: var(--background-mentioned) !important;
+  border-left: 2px solid var(--omarchy-accent);
+}
+
+[class*="mentioned_"]:hover {
+  background-color: var(--background-mentioned-hover) !important;
+}
+
+[class*="mentioned_"]::before {
+  background-color: var(--omarchy-accent) !important;
+}
+
+.mention,
+[class*="mention_"] {
+  color: var(--omarchy-accent);
+  background-color: rgba(122, 162, 247, 0.16);
+  border-radius: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mention:hover,
+[class*="mention_"]:hover {
+  color: var(--omarchy-text-bright);
+  background-color: rgba(122, 162, 247, 0.28);
+}
+
+/* Active Channel Pills & Unread Indicators */
+[class*="modeSelected_"] [class*="link_"],
+[class*="modeSelected_"]:hover [class*="link_"] {
+  background-color: var(--background-modifier-selected);
+  box-shadow: inset 3px 0 0 var(--omarchy-accent);
+}
+
+[class*="modeSelected_"] [class*="name_"],
+[class*="modeSelected_"] [class*="icon_"] {
+  color: var(--omarchy-text-bright);
+}
+
+[class*="unread_"][class*="unreadRelevant_"],
+[class*="pill_"] span {
+  background-color: var(--omarchy-accent);
+}
+
+/* Code Blocks & Inline Code */
+[class*="markup_"] pre {
+  background-color: #11121a;
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 8px;
+}
+
+[class*="markup_"] code,
+code.inline,
+.hljs {
+  background-color: #11121a;
+  color: var(--omarchy-text-normal);
+  border: 1px solid var(--omarchy-border-subtle);
+  border-radius: 5px;
+}
+
+[class*="markup_"] pre code,
+[class*="markup_"] pre .hljs {
+  border: none;
+  background-color: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--omarchy-text-muted);
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: var(--omarchy-ansi-magenta);
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: var(--omarchy-positive);
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-type,
+.hljs-built_in {
+  color: var(--omarchy-warning);
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-function,
+.hljs-name {
+  color: var(--omarchy-accent);
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-template-variable {
+  color: var(--omarchy-ansi-cyan);
+}
+
+.hljs-deletion,
+.hljs-meta {
+  color: var(--omarchy-danger);
+}
+
+/* Chat Input Bar, Search Box & Form Controls */
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+  background-color: var(--channeltextarea-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer_"]:focus-within {
+  border-color: var(--omarchy-accent);
+  box-shadow: 0 0 0 1px rgba(122, 162, 247, 0.35);
+}
+
+[class*="searchBar_"],
+[class*="inputDefault_"] {
+  background-color: var(--input-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 6px;
+  color: var(--omarchy-text-normal);
+}
+
+[class*="searchBar_"]:focus-within,
+[class*="inputDefault_"]:focus {
+  border-color: var(--omarchy-accent);
+}
+
+/* Brand Button Contrast */
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorBrandNew_"] {
+  background-color: var(--omarchy-accent);
+  color: var(--omarchy-accent-text);
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorBrandNew_"]:hover {
+  background-color: var(--omarchy-accent-hover);
+  color: var(--omarchy-accent-text);
+}
+
+/* Floating Cards, Popouts, Context Menus & Modals */
+[class*="menu_"],
+[class*="userPopoutOuter_"],
+[class*="root_"][role="dialog"] {
+  background-color: var(--background-floating);
+  border: 1px solid var(--omarchy-border-normal);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}

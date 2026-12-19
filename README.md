@@ -205,6 +205,18 @@ cp screensaver/tokyo-night-reborn.txt ~/.config/omarchy/branding/screensaver.txt
 omarchy-launch-screensaver force
 ```
 
+#### 5. Discord / Vencord Theme
+
+A self-contained [`vencord.theme.css`](vencord.theme.css) theme file (compatible with **Vencord**, **Vesktop**, and **BetterDiscord**, with zero external `@import` dependencies) is included at the repository root to match **Tokyo Night Reborn**'s midnight indigo surfaces and electric blue/cyan accents.
+
+1. Drop [`vencord.theme.css`](vencord.theme.css) into your Discord client's `themes/` folder (for example `~/.config/vesktop/themes/`, `~/.config/Vencord/themes/`, or `~/.config/BetterDiscord/themes/`):
+   ```bash
+   # Example for Vesktop (adjust path for Vencord or BetterDiscord)
+   mkdir -p ~/.config/vesktop/themes
+   cp vencord.theme.css ~/.config/vesktop/themes/tokyo-night-reborn.theme.css
+   ```
+2. Open Discord/Vesktop → **Settings → Themes** (or **Vencord → Themes**) and enable **Tokyo Night Reborn**.
+
 ---
 
 ## License & Attribution
