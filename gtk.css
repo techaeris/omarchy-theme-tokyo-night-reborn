@@ -1,0 +1,53 @@
+/* Tokyo Night Reborn — Anime Edition — GTK 3 & GTK 4 Palette */
+@define-color background #1a1b26;
+@define-color surface #16161e;
+@define-color selection_slate #292e42;
+@define-color raised_surface #414868;
+@define-color foreground #a9b1d6;
+@define-color bright_foreground #c0caf5;
+@define-color muted_indigo #565f89;
+@define-color neon_blue #7aa2f7;
+@define-color electric_cyan #7dcfff;
+@define-color deep_cyan #449dab;
+@define-color cyber_violet #bb9af7;
+@define-color soft_magenta #ad8ee6;
+@define-color sakura_red #f7768e;
+@define-color jade_green #9ece6a;
+@define-color amber_gold #e0af68;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.72);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @neon_blue;
+@define-color accent_fg_color @background;
+@define-color accent_color @electric_cyan;
+@define-color destructive_bg_color @sakura_red;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @jade_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @amber_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @sakura_red;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_slate;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @muted_indigo;
+@define-color borders alpha(@raised_surface, 0.75);

@@ -1,0 +1,126 @@
+# Tokyo Night Reborn — Anime Edition — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Tokyo Indigo (#1a1b26) & Midnight Alley (#16161e) surfaces, Soft Lavender Fog (#a9b1d6) & Moonlit Mist (#c0caf5) typography,
+# Selection Slate (#292e42), Raised Surface (#414868), and Neon Blue / Electric Cyan / Cyber Violet accents.
+
+[bar]
+background       = "#1a1b26"
+background-alpha = 0.94
+text             = "#a9b1d6"
+active           = "#7aa2f7"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(7aa2f7ee) rgba(7dcfffee) rgba(bb9af7ee) 45deg"
+active-border-foreground = "rgba(7aa2f7ee) rgba(bb9af7ee) 45deg"
+
+[controls]
+normal-color        = "#a9b1d6"
+normal-fill-alpha   = 0.05
+normal-border       = "#414868"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#c0caf5"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#7dcfff"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.65
+
+focus-color        = "#7aa2f7"
+focus-fill-alpha   = 0.14
+focus-border       = "#7dcfff"
+focus-border-width = 1
+focus-border-alpha = 0.78
+
+selected-color        = "#292e42"
+selected-fill-alpha   = 0.74
+selected-border       = "#7aa2f7"
+selected-border-width = 1
+selected-border-alpha = 0.88
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#16161e"
+background-alpha = 0.96
+text             = "#a9b1d6"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#16161e"
+background-alpha = 0.97
+text             = "#c0caf5"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#16161e"
+background-alpha = 0.96
+text             = "#a9b1d6"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#7dcfff"
+
+[launcher]
+background                = "#1a1b26"
+background-alpha          = 0.96
+text                      = "#a9b1d6"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#11121a"
+scrim-alpha               = 0.68
+selected-background       = "#292e42"
+selected-background-alpha = 0.82
+selected-text             = "#c0caf5"
+selected-border           = "#7aa2f7"
+selected-border-alpha     = 0.88
+
+[menu]
+background                = "#1a1b26"
+background-alpha          = 0.96
+text                      = "#a9b1d6"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#11121a"
+scrim-alpha               = 0.68
+selected-background       = "#292e42"
+selected-background-alpha = 0.82
+selected-text             = "#c0caf5"
+selected-border           = "#bb9af7"
+selected-border-alpha     = 0.85
+
+[polkit]
+background       = "#16161e"
+background-alpha = 0.98
+text             = "#a9b1d6"
+text-error       = "#f7768e"
+border           = "hyprland.active-border"
+border-error     = "#f7768e"
+border-alpha     = 1.0
+scrim            = "#11121a"
+scrim-alpha      = 0.72
+accent           = "#7aa2f7"
+
+[lock]
+background       = "#1a1b26"
+background-alpha = 0.88
+text             = "#c0caf5"
+placeholder      = "#565f89"
+text-error       = "#f7768e"
+border           = "rgba(7dcfffee) rgba(bb9af7ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#f7768e"
+border-alpha     = 1.0
+selection        = "#7aa2f7"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#a9b1d6"
+selected-border         = "#7dcfff"
+selected-border-alpha   = 1.0
+unselected-border       = "#414868"
+unselected-border-alpha = 0.50

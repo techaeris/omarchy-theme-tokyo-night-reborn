@@ -1,0 +1,21 @@
+# Tokyo Night Reborn — Anime Edition — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Tokyo Night Reborn" in Strata's Your Themes library.
+
+[[themes]]
+id = "tokyo-night-reborn"
+name = "Tokyo Night Reborn"
+background = "#1a1b26"
+surface = "#16161e"
+text = "#a9b1d6"
+accent = "#7aa2f7"
+danger = "#f7768e"
+muted = "#414868"
+highlight = "#292e42"
+border = "#414868"
+dim_text = "#565f89"
+syntax_keyword = "#bb9af7"
+syntax_string = "#9ece6a"
+syntax_constant = "#e0af68"
+syntax_type = "#7dcfff"
+syntax_preprocessor = "#7aa2f7"

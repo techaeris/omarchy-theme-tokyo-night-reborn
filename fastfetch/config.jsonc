@@ -1,0 +1,113 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/tokyo-night-reborn.txt",
+    "color": {
+      "1": "38;2;192;202;245",
+      "2": "38;2;122;162;247",
+      "3": "38;2;125;207;255",
+      "4": "38;2;187;154;247",
+      "5": "38;2;247;118;142",
+      "6": "38;2;86;95;137"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;192;202;245mTokyo Night Reborn — Anime Edition\u001b[0m \u001b[38;2;125;207;255m◈\u001b[0m \u001b[38;2;187;154;247mbuilt by TECHAERIS\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;122;162;247m───────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Host    ",
+      "keyColor": "38;2;125;207;255",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 OS      ",
+      "keyColor": "38;2;122;162;247"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;187;154;247"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime  ",
+      "keyColor": "38;2;158;206;106"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Packages",
+      "keyColor": "38;2;224;175;104"
+    },
+    {
+      "type": "wm",
+      "key": " WM      ",
+      "keyColor": "38;2;125;207;255"
+    },
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyColor": "38;2;122;162;247"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;187;154;247"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU     ",
+      "keyColor": "38;2;247;118;142",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " GPU     ",
+      "keyColor": "38;2;187;154;247",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Display ",
+      "keyColor": "38;2;125;207;255"
+    },
+    {
+      "type": "memory",
+      "key": " Memory  ",
+      "keyColor": "38;2;224;175;104"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Disk    ",
+      "keyColor": "38;2;158;206;106",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;65;72;104m───────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}
