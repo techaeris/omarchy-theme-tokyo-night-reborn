@@ -1,0 +1,87 @@
+# Tokyo Night Reborn — Anime Edition — btop Telemetry Theme
+# Base (#1A1B26 / #16161E), Frame (#414868), Foreground (#A9B1D6),
+# Muted (#626C9A) -> Foreground (#A9B1D6) -> Accent (#7AA2F7 / #F7768E) gradients.
+
+# Main background
+theme[main_bg]="#1A1B26"
+
+# Main text color
+theme[main_fg]="#A9B1D6"
+
+# Title color for boxes
+theme[title]="#A9B1D6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#7AA2F7"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#292E42"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#C0CAF5"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#626C9A"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#A9B1D6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#16161E"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#F7768E"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#414868"
+theme[mem_box]="#414868"
+theme[net_box]="#414868"
+theme[proc_box]="#414868"
+
+# Box divider line and small boxes line color
+theme[div_line]="#414868"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#626C9A"
+theme[temp_mid]="#A9B1D6"
+theme[temp_end]="#F7768E"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#626C9A"
+theme[cpu_mid]="#A9B1D6"
+theme[cpu_end]="#7AA2F7"
+
+# Mem/Disk free meter
+theme[free_start]="#414868"
+theme[free_mid]="#626C9A"
+theme[free_end]="#A9B1D6"
+
+# Mem/Disk cached meter
+theme[cached_start]="#626C9A"
+theme[cached_mid]="#A9B1D6"
+theme[cached_end]="#7AA2F7"
+
+# Mem/Disk available meter
+theme[available_start]="#626C9A"
+theme[available_mid]="#A9B1D6"
+theme[available_end]="#7AA2F7"
+
+# Mem/Disk used meter
+theme[used_start]="#626C9A"
+theme[used_mid]="#A9B1D6"
+theme[used_end]="#F7768E"
+
+# Download graph colors
+theme[download_start]="#626C9A"
+theme[download_mid]="#A9B1D6"
+theme[download_end]="#7AA2F7"
+
+# Upload graph colors
+theme[upload_start]="#626C9A"
+theme[upload_mid]="#A9B1D6"
+theme[upload_end]="#F7768E"
+
+# Process box color gradient
+theme[process_start]="#626C9A"
+theme[process_mid]="#A9B1D6"
+theme[process_end]="#7AA2F7"

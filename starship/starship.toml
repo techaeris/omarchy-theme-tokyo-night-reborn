@@ -1,0 +1,44 @@
+# Tokyo Night Reborn — Anime Edition — Starship Prompt
+# Minimal prompt mapped to the Tokyo Night Reborn — Anime Edition palette
+# Palette: Base (#1A1B26) | Border (#414868) | Muted (#626C9A) |
+#          Foreground (#A9B1D6) | Accent (#7AA2F7) | Critical (#F7768E)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #7AA2F7)"
+error_symbol = "[❯](dimmed #626C9A)"
+
+[directory]
+style = "#626C9A"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #626C9A"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#F7768E"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#A9B1D6"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#A9B1D6"
+modified = "[●](#7AA2F7) "
+untracked = "[?](#7AA2F7) "
+deleted = "[×](#F7768E) "
+conflicted = "[!](#F7768E bold) "
+staged = "[+](#A9B1D6) "
+renamed = "[»](#A9B1D6) "
+ahead = "[⇡${count}](#A9B1D6) "
+behind = "[⇣${count}](#626C9A) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#7AA2F7) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#626C9A) "
